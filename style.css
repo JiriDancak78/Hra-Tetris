@@ -1,0 +1,68 @@
+/* Reset úplně všeho */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Celá stránka – černé pozadí, žádný scroll */
+html, body {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Press Start 2P', monospace;
+  overflow: hidden; /* 💀 Tohle eliminuje posuvníky */
+}
+
+/* Kontejner pro vycentrování hry */
+#wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+/* Nadpis */
+h1 {
+  font-size: 1.5rem;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff;
+  margin-bottom: 20px;
+}
+
+/* HUD */
+#hud {
+  display: flex;
+  justify-content: space-between;
+  width: 240px;
+  margin: 0 auto 10px auto;
+  font-size: 0.8rem;
+}
+
+/* Canvas */
+#tetris-canvas {
+  display: block;
+  border: 2px solid #0ff;
+  box-shadow: 0 0 20px #0ff;
+  background-color: #000;
+  margin: 0 auto 20px auto;
+}
+
+/* Tlačítko hudby */
+#toggle-music {
+  background-color: #0ff;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  font-size: 0.7rem;
+  cursor: pointer;
+  font-family: 'Press Start 2P', monospace;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+#toggle-music:hover {
+  background-color: #00cccc;
+}

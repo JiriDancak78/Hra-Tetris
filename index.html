@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <title>Tetris</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <div id="wrapper">
+    <h1>TETRIS</h1>
+    <div id="hud">
+      <span id="score">SCORE: 0000</span>
+      <span id="level">LEVEL: 1</span>
+    </div>
+    <canvas id="tetris-canvas"></canvas>
+    <button id="toggle-music">Hudba: Zapnutá</button>
+  </div>
+
+  <audio id="bg-music" src="sounds/music.mp3" loop></audio>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
